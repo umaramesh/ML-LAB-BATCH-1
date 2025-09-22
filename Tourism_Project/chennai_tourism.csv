@@ -1,0 +1,11 @@
+id,name,category,description,latitude,longitude,image
+1,Marina Beach,Beach,"One of the longest urban beaches in the world, popular for sunrise and evening walks.",13.0500,80.2824,marina.jpg
+2,Kapaleeshwarar Temple,Historical,"A historic Dravidian-style temple dedicated to Lord Shiva in Mylapore.",13.0331,80.2691,kapaleeshwarar.jpg
+3,Fort St. George,Historical,"The first English fortress in India, now a museum and administrative building.",13.0797,80.2870,fortstgeorge.jpg
+4,Government Museum,Historical,"Established in 1851, showcasing archaeology, numismatics, zoology, and art.",13.0725,80.2606,museum.jpg
+5,Guindy National Park,Nature,"A protected area with diverse flora and fauna, located within the city.",13.0109,80.2209,guindy.jpg
+6,VGP Universal Kingdom,Adventure,"A popular amusement and theme park on East Coast Road.",12.9174,80.2480,vgp.jpg
+7,Santhome Cathedral Basilica,Historical,"A neo-gothic style Roman Catholic basilica built over the tomb of St. Thomas.",13.0338,80.2792,santhome.jpg
+8,Arignar Anna Zoological Park,Nature,"Also known as Vandalur Zoo, one of the largest zoological parks in South Asia.",12.8792,80.0811,vandalur.jpg
+9,Express Avenue Mall,Modern,"A large shopping mall with retail, dining, and entertainment options.",13.0597,80.2655,expressavenue.jpg
+10,Semmozhi Poonga,Nature,"A botanical garden with landscaped gardens, fountains, and exotic plants.",13.0552,80.2434,semmozhi.jpg
